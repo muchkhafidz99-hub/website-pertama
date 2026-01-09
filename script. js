@@ -1,0 +1,6 @@
+function klikSaya() {
+    alert("Halo! Ini JavaScript pertamamu 🎉");
+}
+function ubahTeks() {
+    document.getElementById("teks").innerHTML = "Teks berhasil diubah!";
+}
